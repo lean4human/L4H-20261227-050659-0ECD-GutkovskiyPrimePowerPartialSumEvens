@@ -9,5 +9,33 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20261227-050659-0ECD-GutkovskiyPrimePowerPartialSumEvens",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "225225e01c557d048099fccad6764df41e9257d61b3b7c538169012ea7274b5b",
+      "source": {
+        "revision": "b2d2c14cfea21c4da89625c049836f950a7b773b",
+        "path": "README.md",
+        "sha256": "289f880196458f693edd3aeda0814c300c97c15f16acb90d693fe8975e78a909",
+        "authors": [
+          "Ilya Gutkovskiy"
+        ],
+        "locator": "Ilya Gutkovskiy, OEIS A287662, revision four, lines five and six, the rule and the conjecture about even values.",
+        "prior_credit": "Ilya Gutkovskiy recorded this conjecture in the May 29, 2017 entry. He also gave the initial terms, a worked example and a program."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does every positive even integer $k$ occur as $a(n)$ for some $n\\ge1$ in Gutkovskiy’s greedy sequence with prime power partial sums?",
+          "title": "Does every positive even number occur in Gutkovskiy’s sequence with prime power partial sums?",
+          "value": "Decide whether the least unused choice with a prime power total eventually selects each positive even integer."
+        },
+        "zh": {
+          "statement": "在 Gutkovskiy 的部分和为素数幂的贪心数列中，是否对每个正偶数 $k$ 都存在 $n\\ge1$ 使 $a(n)=k$？",
+          "title": "Gutkovskiy 部分和为素数幂的数列能取遍正偶数吗？",
+          "value": "判断按使部分和为素数幂的规则选取最小未用正整数，是否最终能选到每个正偶数。"
+        }
+      }
+    }
+  }
 }
