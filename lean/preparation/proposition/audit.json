@@ -1,0 +1,121 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The single prescribed seed and first greedy step were checked separately. The only prescribed initial term is one. Its partial sum is exempt from the prime-power requirement.",
+      "clause": "start",
+      "conclusion": "The only prescribed initial term is one. Its partial sum is exempt from the prime-power requirement.",
+      "definitions": "The common greedy recursion uses natural values and stores the prefix in reverse order. The only prescribed initial term is one. Its partial sum is exempt from the prime-power requirement.",
+      "dependencies": "The exact target elaborates and the choice nonemptiness has an independent Lean proof. The only prescribed initial term is one. Its partial sum is exempt from the prime-power requirement.",
+      "hypotheses": "Every selected value is positive and unused and  passes the full-prefix prime-power test. The only prescribed initial term is one. Its partial sum is exempt from the prime-power requirement.",
+      "nonvacuity": "The source starts with one, and a prime exceeding twice the current sum ensures a later legal candidate. The only prescribed initial term is one. Its partial sum is exempt from the prime-power requirement.",
+      "quantifiers": "I checked the exact numerical domains and indexing in the original and the frozen target. The only prescribed initial term is one. Its partial sum is exempt from the prime-power requirement.",
+      "scope_and_credit": "The fixed Gutkovskiy edition gives the quoted core rule and question or result. The only prescribed initial term is one. Its partial sum is exempt from the prime-power requirement.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The single prescribed seed and first greedy step were checked separately. The least positive candidate is taken from a nonempty set. A sufficiently large prime minus the current sum gives an eligible unused candidate at every step.",
+      "clause": "minimum",
+      "conclusion": "The least positive candidate is taken from a nonempty set. A sufficiently large prime minus the current sum gives an eligible unused candidate at every step.",
+      "definitions": "The common greedy recursion uses natural values and stores the prefix in reverse order. The least positive candidate is taken from a nonempty set. A sufficiently large prime minus the current sum gives an eligible unused candidate at every step.",
+      "dependencies": "The exact target elaborates and the choice nonemptiness has an independent Lean proof. The least positive candidate is taken from a nonempty set. A sufficiently large prime minus the current sum gives an eligible unused candidate at every step.",
+      "hypotheses": "Every selected value is positive and unused and  passes the full-prefix prime-power test. The least positive candidate is taken from a nonempty set. A sufficiently large prime minus the current sum gives an eligible unused candidate at every step.",
+      "nonvacuity": "The source starts with one, and a prime exceeding twice the current sum ensures a later legal candidate. The least positive candidate is taken from a nonempty set. A sufficiently large prime minus the current sum gives an eligible unused candidate at every step.",
+      "quantifiers": "I checked the exact numerical domains and indexing in the original and the frozen target. The least positive candidate is taken from a nonempty set. A sufficiently large prime minus the current sum gives an eligible unused candidate at every step.",
+      "scope_and_credit": "The fixed Gutkovskiy edition gives the quoted core rule and question or result. The least positive candidate is taken from a nonempty set. A sufficiently large prime minus the current sum gives an eligible unused candidate at every step.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The single prescribed seed and first greedy step were checked separately. The candidate cannot occur anywhere in the stored earlier prefix. Tests use the entire prior list, and Lean proves no repeat at positive indices.",
+      "clause": "unused",
+      "conclusion": "The candidate cannot occur anywhere in the stored earlier prefix. Tests use the entire prior list, and Lean proves no repeat at positive indices.",
+      "definitions": "The common greedy recursion uses natural values and stores the prefix in reverse order. The candidate cannot occur anywhere in the stored earlier prefix. Tests use the entire prior list, and Lean proves no repeat at positive indices.",
+      "dependencies": "The exact target elaborates and the choice nonemptiness has an independent Lean proof. The candidate cannot occur anywhere in the stored earlier prefix. Tests use the entire prior list, and Lean proves no repeat at positive indices.",
+      "hypotheses": "Every selected value is positive and unused and  passes the full-prefix prime-power test. The candidate cannot occur anywhere in the stored earlier prefix. Tests use the entire prior list, and Lean proves no repeat at positive indices.",
+      "nonvacuity": "The source starts with one, and a prime exceeding twice the current sum ensures a later legal candidate. The candidate cannot occur anywhere in the stored earlier prefix. Tests use the entire prior list, and Lean proves no repeat at positive indices.",
+      "quantifiers": "I checked the exact numerical domains and indexing in the original and the frozen target. The candidate cannot occur anywhere in the stored earlier prefix. Tests use the entire prior list, and Lean proves no repeat at positive indices.",
+      "scope_and_credit": "The fixed Gutkovskiy edition gives the quoted core rule and question or result. The candidate cannot occur anywhere in the stored earlier prefix. Tests use the entire prior list, and Lean proves no repeat at positive indices.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The single prescribed seed and first greedy step were checked separately. The definition tests the sum of all earlier terms plus the proposed candidate against the natural prime-power predicate. A positive exponent allows primes themselves.",
+      "clause": "sum",
+      "conclusion": "The definition tests the sum of all earlier terms plus the proposed candidate against the natural prime-power predicate. A positive exponent allows primes themselves.",
+      "definitions": "The common greedy recursion uses natural values and stores the prefix in reverse order. The definition tests the sum of all earlier terms plus the proposed candidate against the natural prime-power predicate. A positive exponent allows primes themselves.",
+      "dependencies": "The exact target elaborates and the choice nonemptiness has an independent Lean proof. The definition tests the sum of all earlier terms plus the proposed candidate against the natural prime-power predicate. A positive exponent allows primes themselves.",
+      "hypotheses": "Every selected value is positive and unused and  passes the full-prefix prime-power test. The definition tests the sum of all earlier terms plus the proposed candidate against the natural prime-power predicate. A positive exponent allows primes themselves.",
+      "nonvacuity": "The source starts with one, and a prime exceeding twice the current sum ensures a later legal candidate. The definition tests the sum of all earlier terms plus the proposed candidate against the natural prime-power predicate. A positive exponent allows primes themselves.",
+      "quantifiers": "I checked the exact numerical domains and indexing in the original and the frozen target. The definition tests the sum of all earlier terms plus the proposed candidate against the natural prime-power predicate. A positive exponent allows primes themselves.",
+      "scope_and_credit": "The fixed Gutkovskiy edition gives the quoted core rule and question or result. The definition tests the sum of all earlier terms plus the proposed candidate against the natural prime-power predicate. A positive exponent allows primes themselves.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The single prescribed seed and first greedy step were checked separately. The stored reversed prefix gains its least eligible value at the front at every step from index two.",
+      "clause": "update",
+      "conclusion": "The stored reversed prefix gains its least eligible value at the front at every step from index two.",
+      "definitions": "The common greedy recursion uses natural values and stores the prefix in reverse order. The stored reversed prefix gains its least eligible value at the front at every step from index two.",
+      "dependencies": "The exact target elaborates and the choice nonemptiness has an independent Lean proof. The stored reversed prefix gains its least eligible value at the front at every step from index two.",
+      "hypotheses": "Every selected value is positive and unused and  passes the full-prefix prime-power test. The stored reversed prefix gains its least eligible value at the front at every step from index two.",
+      "nonvacuity": "The source starts with one, and a prime exceeding twice the current sum ensures a later legal candidate. The stored reversed prefix gains its least eligible value at the front at every step from index two.",
+      "quantifiers": "I checked the exact numerical domains and indexing in the original and the frozen target. The stored reversed prefix gains its least eligible value at the front at every step from index two.",
+      "scope_and_credit": "The fixed Gutkovskiy edition gives the quoted core rule and question or result. The stored reversed prefix gains its least eligible value at the front at every step from index two.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The single prescribed seed and first greedy step were checked separately. The current term is the head of its reversed prefix at each positive index. The empty prefix at zero is outside the statement.",
+      "clause": "term",
+      "conclusion": "The current term is the head of its reversed prefix at each positive index. The empty prefix at zero is outside the statement.",
+      "definitions": "The common greedy recursion uses natural values and stores the prefix in reverse order. The current term is the head of its reversed prefix at each positive index. The empty prefix at zero is outside the statement.",
+      "dependencies": "The exact target elaborates and the choice nonemptiness has an independent Lean proof. The current term is the head of its reversed prefix at each positive index. The empty prefix at zero is outside the statement.",
+      "hypotheses": "Every selected value is positive and unused and  passes the full-prefix prime-power test. The current term is the head of its reversed prefix at each positive index. The empty prefix at zero is outside the statement.",
+      "nonvacuity": "The source starts with one, and a prime exceeding twice the current sum ensures a later legal candidate. The current term is the head of its reversed prefix at each positive index. The empty prefix at zero is outside the statement.",
+      "quantifiers": "I checked the exact numerical domains and indexing in the original and the frozen target. The current term is the head of its reversed prefix at each positive index. The empty prefix at zero is outside the statement.",
+      "scope_and_credit": "The fixed Gutkovskiy edition gives the quoted core rule and question or result. The current term is the head of its reversed prefix at each positive index. The empty prefix at zero is outside the statement.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The single prescribed seed and first greedy step were checked separately. The conjecture ranges over strictly positive values and the witnessing index is positive. Zero is excluded in both places.",
+      "clause": "positive",
+      "conclusion": "The conjecture ranges over strictly positive values and the witnessing index is positive. Zero is excluded in both places.",
+      "definitions": "The common greedy recursion uses natural values and stores the prefix in reverse order. The conjecture ranges over strictly positive values and the witnessing index is positive. Zero is excluded in both places.",
+      "dependencies": "The exact target elaborates and the choice nonemptiness has an independent Lean proof. The conjecture ranges over strictly positive values and the witnessing index is positive. Zero is excluded in both places.",
+      "hypotheses": "Every selected value is positive and unused and  passes the full-prefix prime-power test. The conjecture ranges over strictly positive values and the witnessing index is positive. Zero is excluded in both places.",
+      "nonvacuity": "The source starts with one, and a prime exceeding twice the current sum ensures a later legal candidate. The conjecture ranges over strictly positive values and the witnessing index is positive. Zero is excluded in both places.",
+      "quantifiers": "I checked the exact numerical domains and indexing in the original and the frozen target. The conjecture ranges over strictly positive values and the witnessing index is positive. Zero is excluded in both places.",
+      "scope_and_credit": "The fixed Gutkovskiy edition gives the quoted core rule and question or result. The conjecture ranges over strictly positive values and the witnessing index is positive. Zero is excluded in both places.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The single prescribed seed and first greedy step were checked separately. Only positive even values need witnesses. Odd sequence terms are allowed and occur, including the single seed.",
+      "clause": "even",
+      "conclusion": "Only positive even values need witnesses. Odd sequence terms are allowed and occur, including the single seed.",
+      "definitions": "The common greedy recursion uses natural values and stores the prefix in reverse order. Only positive even values need witnesses. Odd sequence terms are allowed and occur, including the single seed.",
+      "dependencies": "The exact target elaborates and the choice nonemptiness has an independent Lean proof. Only positive even values need witnesses. Odd sequence terms are allowed and occur, including the single seed.",
+      "hypotheses": "Every selected value is positive and unused and  passes the full-prefix prime-power test. Only positive even values need witnesses. Odd sequence terms are allowed and occur, including the single seed.",
+      "nonvacuity": "The source starts with one, and a prime exceeding twice the current sum ensures a later legal candidate. Only positive even values need witnesses. Odd sequence terms are allowed and occur, including the single seed.",
+      "quantifiers": "I checked the exact numerical domains and indexing in the original and the frozen target. Only positive even values need witnesses. Odd sequence terms are allowed and occur, including the single seed.",
+      "scope_and_credit": "The fixed Gutkovskiy edition gives the quoted core rule and question or result. Only positive even values need witnesses. Odd sequence terms are allowed and occur, including the single seed.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The single prescribed seed and first greedy step were checked separately. Each positive even value is required to be equal to an actual term at some positive index. The finite computations leave the quantifier over all such values open.",
+      "clause": "occurs",
+      "conclusion": "Each positive even value is required to be equal to an actual term at some positive index. The finite computations leave the quantifier over all such values open.",
+      "definitions": "The common greedy recursion uses natural values and stores the prefix in reverse order. Each positive even value is required to be equal to an actual term at some positive index. The finite computations leave the quantifier over all such values open.",
+      "dependencies": "The exact target elaborates and the choice nonemptiness has an independent Lean proof. Each positive even value is required to be equal to an actual term at some positive index. The finite computations leave the quantifier over all such values open.",
+      "hypotheses": "Every selected value is positive and unused and  passes the full-prefix prime-power test. Each positive even value is required to be equal to an actual term at some positive index. The finite computations leave the quantifier over all such values open.",
+      "nonvacuity": "The source starts with one, and a prime exceeding twice the current sum ensures a later legal candidate. Each positive even value is required to be equal to an actual term at some positive index. The finite computations leave the quantifier over all such values open.",
+      "quantifiers": "I checked the exact numerical domains and indexing in the original and the frozen target. Each positive even value is required to be equal to an actual term at some positive index. The finite computations leave the quantifier over all such values open.",
+      "scope_and_credit": "The fixed Gutkovskiy edition gives the quoted core rule and question or result. Each positive even value is required to be equal to an actual term at some positive index. The finite computations leave the quantifier over all such values open.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "7115c2a6758e7fa6a3d8cf797ed4a5d6ce6444dfc15c21c8b40721c7d57295ca",
+  "repository": "lean4human/L4H-20261227-050659-0ECD-GutkovskiyPrimePowerPartialSumEvens",
+  "reviewer_operation": "site-review-t6irTYupRo_5x3wVEfhBIKN_hpxNmMopfmaCqv3xR-8",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "I matched all supplied clauses, the exact Lean target, the source edition and both publication languages. The source's offset one and the exact full-prefix prime-power condition are preserved. The original conjecture requires occurrence of every positive even integer. The exact Lean target preserves those quantifiers. All positive indices have distinct terms and every post-seed partial sum is a prime power by a separate Lean proof. The even occurrence claim is open in this review. Lean also proves that a permanently missing positive candidate eventually fails the prime-power test at every index. The reduction does not establish the needed arbitrarily late eligibility.",
+  "source_digest": "289f880196458f693edd3aeda0814c300c97c15f16acb90d693fe8975e78a909",
+  "target_id": "proposition"
+}
