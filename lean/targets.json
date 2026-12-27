@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "225225e01c557d048099fccad6764df41e9257d61b3b7c538169012ea7274b5b",
-      "source": {
-        "revision": "b2d2c14cfea21c4da89625c049836f950a7b773b",
-        "path": "README.md",
-        "sha256": "289f880196458f693edd3aeda0814c300c97c15f16acb90d693fe8975e78a909",
-        "authors": [
-          "Ilya Gutkovskiy"
-        ],
-        "locator": "Ilya Gutkovskiy, OEIS A287662, revision four, lines five and six, the rule and the conjecture about even values.",
-        "prior_credit": "Ilya Gutkovskiy recorded this conjecture in the May 29, 2017 entry. He also gave the initial terms, a worked example and a program."
-      },
       "reading": {
         "en": {
           "statement": "Does every positive even integer $k$ occur as $a(n)$ for some $n\\ge1$ in Gutkovskiy’s greedy sequence with prime power partial sums?",
@@ -35,7 +23,43 @@
           "title": "Gutkovskiy 部分和为素数幂的数列能取遍正偶数吗？",
           "value": "判断按使部分和为素数幂的规则选取最小未用正整数，是否最终能选到每个正偶数。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The range begins with two. Zero is excluded by positivity. An occurrence may be at any positive index. Odd terms can occur without affecting the assertion.",
+        "correspondence": {
+          "conclusion": "Every positive even integer occurs among the selected terms.",
+          "correspondence": "The list of length one is the prescribed seed. Each later list prepends the next choice to the earlier list. This reversal preserves membership and the total. Subtract the earlier total from a prime larger than that total plus the largest earlier term. The difference is positive, unused and produces a prime total. Thus the candidate set is nonempty and its infimum selects its least member. Every positive length gives a nonempty list whose head is the most recent term. The default zero is never used at a queried index. Positivity and evenness restrict the universally chosen value. The witness is a positive index of the sequence. No bound on the index is assumed.",
+          "definitions": "Indices and terms are positive integers. A prime power has positive exponent. Only the initial term is prescribed. The candidate set for each later term includes all unused positive integers meeting the sum test.",
+          "hypotheses": "Put $a(1)=1$. For each integer $n\\ge 2$ write\n$$S_{n-1}=\\sum_{j=1}^{n-1}a(j).$$\nChoose $a(n)$ as the least positive integer $k$ absent from $a(1),\\ldots,a(n-1)$ such that $S_{n-1}+k=p^e$ for a prime $p$ and an integer $e\\ge1$. Primes themselves qualify. Only terms after the seed use this test. For instance $a(5)=3$ gives $S_5=16=2^4$.",
+          "reviewer": "site-review-t6irTYupRo_5x3wVEfhBIKN_hpxNmMopfmaCqv3xR-8",
+          "scope": "The range begins with two. Zero is excluded by positivity. An occurrence may be at any positive index. Odd terms can occur without affecting the assertion.",
+          "source_statement": "Does every positive even integer $k$ occur as $a(n)$ for some $n\\ge1$ in Gutkovskiy’s greedy sequence with prime power partial sums?"
+        },
+        "dependencies": "Natural numbers, finite lists, addition, membership, recursion, prime powers, existence of arbitrarily large primes and the infimum of a nonempty set of natural numbers.",
+        "domains": "Indices and terms are positive integers. A prime power has positive exponent. Only the initial term is prescribed. The candidate set for each later term includes all unused positive integers meeting the sum test.",
+        "evidence": {
+          "audit_sha256": "1044e55a6e5c14e6cbafd147257960986361dc94a440cffe791bce6ad1865ddd",
+          "owner_pull_request": 1,
+          "proposal_sha256": "7115c2a6758e7fa6a3d8cf797ed4a5d6ce6444dfc15c21c8b40721c7d57295ca"
+        },
+        "nonvacuity": "Two occurs at the second position. One hundred and ten occurs just beyond the printed list. Every positive even number remains in scope regardless of its size.",
+        "preparer": "site-publication-b2d2c14cfea21c4da89625c049836f950a7b773b",
+        "reviewer": "site-review-t6irTYupRo_5x3wVEfhBIKN_hpxNmMopfmaCqv3xR-8",
+        "source_sha256": "289f880196458f693edd3aeda0814c300c97c15f16acb90d693fe8975e78a909",
+        "target_digest": "225225e01c557d048099fccad6764df41e9257d61b3b7c538169012ea7274b5b"
+      },
+      "source": {
+        "authors": [
+          "Ilya Gutkovskiy"
+        ],
+        "locator": "Ilya Gutkovskiy, OEIS A287662, revision four, lines five and six, the rule and the conjecture about even values.",
+        "path": "README.md",
+        "prior_credit": "Ilya Gutkovskiy recorded this conjecture in the May 29, 2017 entry. He also gave the initial terms, a worked example and a program.",
+        "revision": "b2d2c14cfea21c4da89625c049836f950a7b773b",
+        "sha256": "289f880196458f693edd3aeda0814c300c97c15f16acb90d693fe8975e78a909"
+      },
+      "state": "ready",
+      "target_digest": "225225e01c557d048099fccad6764df41e9257d61b3b7c538169012ea7274b5b"
     }
   }
 }
